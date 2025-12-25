@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* ===== Tailwind v4 Theme Tokens ===== */
+@theme {
+  --color-brown-600: #26231E;
+  --color-brown-500: #43403B;
+  --color-brown-400: #75716B;
+  --color-brown-300: #DAD6D1;
+  --color-brown-200: #EFECE8;
+  --color-brown-100: #F9F8F6;
+
+  --color-brand-orange: #F2B68C;
+  --color-brand-green: #12B279;
+  --color-brand-greenSoft: #D7F2E9;
+  --color-brand-red: #EB5164;
+
+  --font-poppins: "Poppins", sans-serif;
+
+  --text-h1: 52px;
+  --leading-h1: 60px;
+
+  --text-h2: 40px;
+  --leading-h2: 48px;
+
+  --text-h3: 24px;
+  --leading-h3: 32px;
+
+  --text-h4: 20px;
+  --leading-h4: 28px;
+
+  --text-body1: 16px;
+  --leading-body1: 24px;
+
+  --text-body2: 14px;
+  --leading-body2: 22px;
+
+  --text-body3: 12px;
+  --leading-body3: 20px;
+}
+
+
